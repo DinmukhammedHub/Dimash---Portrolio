@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dimash | Portfolio</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="glow"></div>
+
+    <nav>
+    <a class="logo">Dimash</a>
+    <a class="link" href="#home">Home</a>
+    <a class="link" href="#about">About</a>
+    <a class="link" href="#projects">Projects</a>
+    <a class="link" href="#skills">Skills</a>
+    <a class="link btn" href="#contact">Contact</a>
+    <button id="theme-toggle">🌙</button>
+
+    </nav>
+
+
+    <section class="hero" id="home">
+        <div class="hero-text">
+            <h1>Sattar<br>Dinmukhammed</h1>
+        <h3>Student at NFMS</h3>
+        </div>
+        <div class="hero-img">
+            <img src="Me.png" alt="Me">
+        </div>
+    </section>
+
+    <section class="about" id="about">
+        <h2>About Me</h2>
+        <p>
+            My name is Dinmukhammed. I am a motivated student who loves programming,
+            algorithms and creating modern websites. I constantly improve my skills
+            and build real projects.
+        </p>
+    </section>
+
+    <section class="projects" id="projects">
+        <h2>Projects</h2>
+        <div class="cards">
+            <div class="card">
+                <img src="diploma.jpeg" alt="Diploma">
+                <h3>Olympiad Diploma</h3>
+                <p>Participation and achievements in academic competitions.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="skills" id="skills">
+        <h2>Skills</h2>
+        <div class="cards">
+
+            <a class="card linkcard" href="https://www.programiz.com/dsa/bubble-sort">
+                <img src="photo.jpeg" alt="Bubble Sort">
+                <h3>Bubble Sort</h3>
+                <p>Classic sorting algorithm with step-by-step comparison.</p>
+            </a>
+
+            <a class="card linkcard" href="https://en.wikipedia.org/wiki/C%2B%2B">
+                <img src="C++.png" alt="C++">
+                <h3>C++</h3>
+                <p>Writing efficient and clean code in C++.</p>
+            </a>
+
+        </div>
+    </section>
+
+    <section class="contact" id="contact">
+        <h2>Contact Me</h2>
+
+        <div class="contact-box">
+            <input type="text" placeholder="Your name">
+            <input type="email" placeholder="Your email">
+            <textarea placeholder="Your message"></textarea>
+            <button>Send message</button>
+        </div>
+
+       <div class="contacts">
+    <p>Email: sattardinmukhammed@gmail.com</p>
+    <p>GitHub: DinnukhammedHub</p>
+    <p>Telegram: Dimash</p>
+       </div>
+
+    </section>
+
+    <footer>
+    © 2025 Dimash. All rights reserved.
+</footer>
+<script>
+        const btn = document.getElementById('theme-toggle');
+        btn.onclick = () => {
+            document.body.classList.toggle('light');
+            btn.textContent = document.body.classList.contains('light') ? '☀️' : '🌙';
+        }
+    </script>
+
+</body>
+</html>
